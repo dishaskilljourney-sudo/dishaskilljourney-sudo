@@ -45,8 +45,3 @@ I believe in being honest about where I am—these are the tools I am actively l
 2. **Retail Business Intelligence Dashboard** *(Power BI, Power Query & DAX)* — *Planned*
 3. **Customer Behaviour Analysis** *(Python, Pandas & NumPy)* — *Planned*
 4. **HR Analytics Dashboard** *(Tableau)* — *Planned*
-
----
-
-### 📈 GitHub Activity
-![Disha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000)
